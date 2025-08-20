@@ -1,0 +1,27 @@
+h1{
+    color:darkolivegreen;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#About{
+    color:red;
+    font-family:'Times New Roman', Times, serif
+}
+#Skills{
+    color:chocolate;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#Projects{
+    color:darkcyan;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#Contact{
+    color:forestgreen;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#Introduction{
+    color:green;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+*{
+    font-size: larger;
+}
